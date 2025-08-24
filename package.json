@@ -1,0 +1,40 @@
+{
+  "name": "toolshop-playwright-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:registration": "npx playwright test --grep \"REGISTRATION\"",
+    "test:positive": "npx playwright test --grep \"PT_\"",
+    "test:negative": "npx playwright test --grep \"NT_\"",
+    "test:alternative": "npx playwright test --grep \"AT_\"",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:mobile": "npx playwright test --project=\"Mobile Chrome\"",
+    "report": "npx playwright show-report",
+    "install:browsers": "npx playwright install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matthias-Zax/toolshop-playwright-tests.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Matthias-Zax/toolshop-playwright-tests/issues"
+  },
+  "homepage": "https://github.com/Matthias-Zax/toolshop-playwright-tests#readme",
+  "description": "",
+  "dependencies": {
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
